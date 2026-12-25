@@ -8,4 +8,5 @@
 ## Скриншот заказа (обязательно по заданию)
 Сохраните его как `screenshots/order.png`, и он появится здесь:
 
-![Заказ](screenshots/order.png)
+<img width="895" height="307" alt="image" src="https://github.com/user-attachments/assets/76af2b5d-4c55-4e2c-b2a3-4d7e0ddaf66b" />
+
