@@ -1,0 +1,6 @@
+{
+  "groups": ["club1"],
+  "keywords": ["велосипед", "коляска"],
+  "stop_words": ["куплю"],
+  "interval_seconds": 120
+}
